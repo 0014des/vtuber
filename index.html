@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>簡易Vtuber体験</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>簡易Vtuber体験サイト</h1>
+    <button id="changeAvatar">アバター切替</button>
+  </header>
+
+  <main>
+    <!-- Webカメラ -->
+    <video id="webcam" autoplay playsinline muted></video>
+
+    <!-- アバター表示 -->
+    <canvas id="avatarCanvas"></canvas>
+  </main>
+
+  <footer>
+    <p>🎤 マイクに話すと口が動きます</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
